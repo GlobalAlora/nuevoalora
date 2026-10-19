@@ -4069,7 +4069,7 @@ At ALORA we design and implement [AI customer care and experience](/en/solucione
     },
     date: "2026-07-26",
     category: { es: ["Desarrollo Web", "Inteligencia Artificial"], en: ["Web Development", "Artificial Intelligence"] },
-    readTime: 11,
+    readTime: 10,
     image: "/images/blog/seo-aeo-geo-sxo-aio-guia-completa.png",
     imageAlt: { es: "Cinco siglas — SEO, AEO, GEO, SXO y AIO — conectadas a un ícono central de búsqueda", en: "Five acronyms — SEO, AEO, GEO, SXO and AIO — connected to a central search icon" },
     relatedSlugs: ["llms-txt-contexto-para-interpretacion-ia", "ia-atencion-cliente-por-industria", "tendencias-seo-para-desarrolladores"],
@@ -4475,6 +4475,299 @@ At ALORA we build [conversational agents powered by generative AI](/en/solucione
         { q: "What type of AI do I need for a chatbot or customer service agent?", a: "Generative AI, specifically a conversational agent built on a language model. It's the technology that understands natural language and generates coherent replies in real time." },
         { q: "Can I use generative and predictive AI together in my business?", a: "Yes, it's increasingly common. A typical case: a predictive model prioritizes which leads are most likely to buy, and a generative model writes the follow-up message for each one." },
         { q: "Which is more expensive to implement, generative or predictive AI?", a: "It depends on the specific case, not the category. A well-scoped generative chatbot can be simpler and faster than a predictive model that requires cleaning years of historical data — and vice versa. Real cost is driven by project scope, not AI type." },
+      ],
+    },
+  },
+  {
+    slug: "software-a-medida-que-es-cuando-lo-necesitas",
+    slugEn: "custom-software-what-it-is-when-you-need-it",
+    title: {
+      es: "Software a medida: qué es, cuándo lo necesita tu empresa y cómo lo desarrollamos en ALORA",
+      en: "Custom Software: What It Is, When Your Business Needs It, and How We Build It at ALORA",
+    },
+    excerpt: {
+      es: "Qué es el software a medida (mucho más que una app con login), las 7 señales concretas de que tu empresa ya superó a las herramientas genéricas, el proceso paso a paso que seguimos en ALORA y ejemplos reales de sistemas en producción.",
+      en: "What custom software really is (much more than an app with a login), 7 concrete signs your business has outgrown off-the-shelf tools, the step-by-step process we follow at ALORA, and real examples of systems running in production.",
+    },
+    date: "2026-10-19",
+    category: { es: ["Desarrollo de Software"], en: ["Software Development"] },
+    readTime: 10,
+    image: "/images/blog/software-a-medida-que-es-cuando-lo-necesitas.png",
+    imageAlt: {
+      es: "Comparación entre una herramienta genérica con planillas sueltas y campos que no encajan, y un panel de software a medida con pipeline, módulos integrados y métricas en tiempo real",
+      en: "Comparison between a generic tool with scattered spreadsheets and fields that don't fit, and a custom software dashboard with a pipeline, integrated modules and real-time metrics",
+    },
+    relatedSlugs: ["automatizacion-ia-pymes-casos", "que-es-un-crm-y-por-que-lo-necesita-tu-empresa", "automatizacion-empresas-make"],
+    content: {
+      es: `
+## ¿Qué es el software a medida?
+
+El software a medida es un sistema diseñado y construido para resolver un proceso específico de una empresa, en lugar de adaptar la empresa a un producto genérico. Se parte de cómo trabaja el negocio — qué datos entran, quién decide qué, qué tiene que pasar después — y recién ahí se define la tecnología, las pantallas y las integraciones.
+
+La diferencia con el software "enlatado" (un CRM genérico, un sistema de gestión por suscripción, una plantilla) es la dirección del ajuste: con una herramienta enlatada, tu equipo se adapta a la herramienta; con software a medida, la herramienta se adapta a tu equipo.
+
+## ¿Qué cuenta como software? Mucho más que una app con login
+
+Cuando se habla de "desarrollar software", mucha gente imagina una aplicación compleja con usuarios, contraseñas y una tienda de apps. En la práctica, software es **cualquier sistema que resuelve un proceso de negocio de forma automática o centralizada**, y aplica a empresas de cualquier rubro y tamaño:
+
+- **Un sistema de gestión interno**: pedidos, stock, turnos, órdenes de trabajo, liquidaciones.
+- **Un panel de control o dashboard**: métricas de ventas, operación o atención en un solo lugar, actualizadas en tiempo real.
+- **Una integración entre sistemas**: tu ecommerce sincronizado con tu ERP, tu CRM conectado con WhatsApp, tu facturación conectada con tu planilla de cobranzas.
+- **Una automatización de procesos**: el flujo que hoy hace una persona copiando datos de un lado a otro, resuelto sin intervención manual.
+- **Un portal para clientes o proveedores**: donde consultan el estado de un pedido, descargan documentación o cargan información sin escribirte.
+- **Una plataforma o marketplace**: un producto digital que conecta a distintos actores de un mercado.
+- **Un producto SaaS propio**: software que tu empresa vende como servicio a otras empresas.
+
+Una ferretería mayorista, un consultorio, una inmobiliaria o una empresa de logística pueden necesitar cualquiera de estos. El tamaño de la empresa define el alcance del proyecto, no si el software a medida aplica o no.
+
+## Software a medida vs. software enlatado: diferencias clave
+
+| Factor | Software enlatado | Software a medida |
+|--------|-------------------|-------------------|
+| Ajuste al proceso | Tu equipo se adapta a la herramienta | La herramienta se adapta a tu proceso |
+| Tiempo de puesta en marcha | Inmediato (días) | Semanas o meses, según alcance |
+| Costo inicial | Bajo (suscripción mensual) | Mayor (inversión en desarrollo) |
+| Costo a largo plazo | Crece con usuarios, módulos y planes | Previsible: hosting, mantenimiento y evolutivos |
+| Integraciones | Las que el proveedor ofrece | Las que tu operación necesita |
+| Escalabilidad | Limitada por el plan y el producto | Diseñada según tu crecimiento |
+| Control de datos | En la plataforma del proveedor | En tu propia infraestructura o la que elijas |
+| Ventaja competitiva | La misma herramienta que usa tu competencia | Un proceso propio, difícil de copiar |
+
+Ninguna columna "gana" siempre. La pregunta correcta es en qué momento está tu empresa y qué tan particular es el proceso que necesitás resolver.
+
+## 7 señales de que tu empresa necesita software a medida
+
+Estas son las señales que vemos con más frecuencia cuando una empresa nos consulta. Si reconocés dos o tres en tu operación, vale la pena evaluar un desarrollo propio.
+
+### 1. Tu proceso no entra en el molde de la herramienta
+
+Usás campos personalizados para cosas que la herramienta no contempla, nombrás etapas con códigos internos para "forzar" un flujo, o directamente salteás pasos del sistema porque no reflejan cómo trabajás. Cuando la herramienta obliga a cambiar un proceso que funciona bien, el costo lo paga tu equipo todos los días.
+
+**Resultado típico:** un sistema donde cada pantalla y cada estado coinciden con lo que tu equipo ya hace, sin atajos ni traducciones.
+
+### 2. Tu equipo vive en planillas paralelas
+
+El sistema "oficial" existe, pero la información real está en un Excel compartido, en un grupo de WhatsApp o en una libreta. Es la señal más clara de que la herramienta actual dejó de acompañar la operación: la gente inventa su propio sistema por fuera.
+
+**Resultado típico:** una única fuente de verdad, donde la información se carga una sola vez y todos ven el mismo dato.
+
+### 3. Tus sistemas trabajan aislados entre sí
+
+El ecommerce por un lado, el ERP por otro, el CRM por otro, y una persona dedicada a pasar datos entre ellos. Cada copia manual es una oportunidad de error: un precio desactualizado, un stock que no coincide, un pedido que se pierde.
+
+**Resultado típico:** sistemas sincronizados automáticamente, como hicimos en [Distri-Sal](/es/casos-de-exito/distrisal), donde productos, stock, precios y pedidos entre WooCommerce y su ERP Centum se mantienen alineados sin carga manual.
+
+### 4. La herramienta frena el crecimiento
+
+Sumaste una sucursal, un canal de venta o un país nuevo, y la herramienta no lo soporta, o lo soporta solo en un plan mucho más caro. Cuando cada paso de crecimiento implica pelear con el sistema, el sistema se convirtió en el techo.
+
+### 5. Pagás por funciones que no usás y te faltan las que necesitás
+
+Las suscripciones genéricas se diseñan para el cliente promedio. Es habitual terminar pagando por diez módulos, usando tres, y resolviendo lo que realmente importa con una herramienta adicional.
+
+### 6. Cualquier cambio depende de un tercero
+
+Querés agregar un campo, un reporte o un paso de aprobación, y la respuesta es "eso no se puede" o "está en el roadmap". Con software propio, la evolución del sistema sigue tus prioridades.
+
+### 7. Tu forma de trabajar es tu ventaja competitiva
+
+Si lo que te diferencia es cómo atendés, cómo cotizás o cómo gestionás la operación, usar la misma herramienta genérica que tu competencia te iguala hacia el promedio. Un sistema propio convierte ese proceso en un activo de la empresa.
+
+## ¿Cuándo alcanza con una herramienta existente?
+
+Una herramienta enlatada es la mejor opción cuando el proceso es estándar (facturación básica, email marketing, agenda simple), cuando la empresa está validando un modelo de negocio y todavía cambia de proceso cada mes, o cuando una automatización no-code con [Make o n8n](/es/blog/automatizacion-empresas-make) conecta lo que ya usás sin necesidad de un sistema nuevo.
+
+En el diagnóstico inicial evaluamos justamente esto: muchas veces la respuesta es una integración o una automatización puntual, y el desarrollo completo queda para cuando la operación lo pida.
+
+## Cómo desarrollamos software a medida en ALORA: el proceso paso a paso
+
+Nuestro proceso de [desarrollo de software a medida](/es/soluciones/desarrollo-software) tiene seis etapas, con entregas iterativas para que veas avances reales desde el principio:
+
+1. **Llamada de relevamiento.** Una primera conversación para conocer tu proyecto, tu negocio y qué necesitás lograr.
+2. **Análisis y elección de tecnología.** Entendemos el problema real y definimos qué tipo de solución lo resuelve mejor: un sistema nuevo, una [aplicación web](/es/soluciones/aplicaciones-web), una integración o una combinación.
+3. **Arquitectura y diseño.** Definimos la estructura técnica y diseñamos la experiencia antes de construir, con pantallas pensadas para cómo trabaja tu equipo.
+4. **Desarrollo y QA.** Construimos con código mantenible y pruebas en cada iteración. Trabajamos con un enfoque AI-first: usamos inteligencia artificial como acelerador en cada etapa para construir más rápido, con el mismo criterio técnico.
+5. **Lanzamiento.** Acompañamos la puesta en producción y validamos que cada flujo funcione con datos reales.
+6. **Mejora continua.** Medimos cómo se usa el sistema y planificamos evolutivos junto a tu equipo.
+
+Todo sistema que entregamos incluye un panel de administración para que tu equipo gestione datos, usuarios y operación por su cuenta.
+
+## Ejemplos reales de software a medida desarrollado por ALORA
+
+Estos son sistemas en producción, construidos con el proceso descrito arriba.
+
+### Autodux: un marketplace de vehículos
+
+[Autodux](/es/casos-de-exito/autodux) necesitaba centralizar un mercado de compra y venta de autos que estaba fragmentado entre grupos y publicaciones sueltas en Comodoro Rivadavia. Construimos una plataforma completa con usuarios, publicaciones, buscador y fichas de vehículo, más dos paneles de gestión: uno para que agencias y particulares administren su presencia y otro para que Autodux controle la calidad de la plataforma. La arquitectura quedó preparada para sumar pagos automatizados y expandirse a nuevas ciudades.
+
+### ALORA CRM: un CRM comercial con WhatsApp e IA
+
+[ALORA CRM](/es/casos-de-exito/alora-crm) es nuestro propio CRM, construido porque ninguna herramienta genérica reflejaba nuestro proceso comercial. Tiene un pipeline por etapas automatizado, fichas de lead que se completan solas según la fuente, WhatsApp con API oficial integrado y un dashboard con cierres, ciclo de venta y performance por país y por fuente. Hoy funciona como marca blanca en 4 clientes, cada uno con su propio proceso y sus propios datos — un buen ejemplo de software a medida que se convierte en producto.
+
+### LIDIA: un producto SaaS para el sector salud
+
+[LIDIA](/es/casos-de-exito/soy-lidia) es un sistema de gestión para consultorios y clínicas con un agente de IA que agenda turnos reales por WhatsApp las 24 horas, cobra señas con Mercado Pago dentro de la conversación y sincroniza agendas multi-profesional y multi-sede con Google Calendar. Hoy se usa en Argentina, Uruguay, España y Chile.
+
+## ¿Cuánto cuesta y cuánto tarda desarrollar software a medida?
+
+El costo y el plazo dependen de tres variables: cuántos procesos resuelve el sistema, cuántas integraciones necesita y cuántos tipos de usuario lo van a usar. Un primer módulo bien acotado — una integración, un panel, un sistema de gestión para un solo proceso — se resuelve en semanas. Una plataforma completa con varios roles, pagos e integraciones lleva meses, y conviene construirla por etapas.
+
+Arrancar con una versión inicial acotada (un MVP) y sumar funciones sobre uso real es casi siempre la forma más eficiente de invertir: se valida rápido, se aprende del uso y cada etapa siguiente se decide con información concreta.
+
+## Cómo empezar
+
+1. Identificá el proceso que más fricción genera hoy: el que más horas consume, más errores produce o más frena el crecimiento.
+2. Describí cómo funciona hoy, aunque sea con planillas y mensajes: qué entra, quién lo procesa, qué sale.
+3. Listá las herramientas que ya usás y que el sistema tendría que conectar.
+4. Definí cómo se vería el éxito: menos horas, menos errores, más capacidad, mejor visibilidad.
+
+Con eso ya hay material para una primera conversación. En ALORA hacemos un diagnóstico gratuito: analizamos tu proceso, te decimos si conviene una herramienta existente, una integración o un desarrollo a medida, y te mostramos qué se puede construir y en qué etapas. [Agendá una llamada gratuita](/es/contacto) de 20 minutos.
+      `,
+      en: `
+## What is custom software?
+
+Custom software is a system designed and built to solve a company's specific process, instead of bending the company to fit a generic product. The starting point is how the business actually works — what data comes in, who decides what, what has to happen next — and only then are the technology, screens and integrations defined.
+
+The difference from off-the-shelf software (a generic CRM, a subscription management system, a template) is the direction of the fit: with an off-the-shelf tool, your team adapts to the tool; with custom software, the tool adapts to your team.
+
+## What counts as software? Much more than an app with a login
+
+When people hear "software development," many picture a complex application with users, passwords and an app store listing. In practice, software is **any system that solves a business process automatically or in a centralized way**, and it applies to companies of any industry and size:
+
+- **An internal management system**: orders, inventory, appointments, work orders, payroll.
+- **A control panel or dashboard**: sales, operations or support metrics in one place, updated in real time.
+- **An integration between systems**: your ecommerce synced with your ERP, your CRM connected to WhatsApp, your invoicing connected to your collections spreadsheet.
+- **Process automation**: the flow someone handles today by copying data from one place to another, running without manual work.
+- **A customer or supplier portal**: where they check an order's status, download documents or submit information without emailing you.
+- **A platform or marketplace**: a digital product that connects different players in a market.
+- **Your own SaaS product**: software your company sells as a service to other businesses.
+
+A wholesale hardware distributor, a medical practice, a real estate agency or a logistics company can need any of these. Company size defines the project's scope, not whether custom software applies.
+
+## Custom software vs. off-the-shelf software: key differences
+
+| Factor | Off-the-shelf software | Custom software |
+|--------|------------------------|-----------------|
+| Process fit | Your team adapts to the tool | The tool adapts to your process |
+| Time to get started | Immediate (days) | Weeks or months, depending on scope |
+| Upfront cost | Low (monthly subscription) | Higher (development investment) |
+| Long-term cost | Grows with users, modules and plans | Predictable: hosting, maintenance and new features |
+| Integrations | Whatever the vendor offers | Whatever your operation needs |
+| Scalability | Limited by the plan and the product | Designed around your growth |
+| Data control | On the vendor's platform | On your own infrastructure or the one you choose |
+| Competitive edge | The same tool your competitors use | Your own process, hard to copy |
+
+Neither column always "wins." The right question is where your company is today and how particular the process you need to solve really is.
+
+## 7 signs your business needs custom software
+
+These are the signs we see most often when a company reaches out to us. If you recognize two or three of them in your operation, a custom build is worth evaluating.
+
+### 1. Your process doesn't fit the tool's mold
+
+You use custom fields for things the tool was never meant to handle, name stages with internal codes to "force" a workflow, or skip steps in the system entirely because they don't reflect how you work. When a tool forces you to change a process that works, your team pays for it every single day.
+
+**Typical result:** a system where every screen and every status matches what your team already does, with no workarounds or translations.
+
+### 2. Your team runs on parallel spreadsheets
+
+The "official" system exists, but the real information lives in a shared Excel file, a WhatsApp group or a notebook. It's the clearest sign the current tool has stopped keeping up with the operation: people build their own system on the side.
+
+**Typical result:** a single source of truth, where information is entered once and everyone sees the same data.
+
+### 3. Your systems work in isolation
+
+Ecommerce on one side, the ERP on another, the CRM on a third, and one person dedicated to moving data between them. Every manual copy is a chance for error: an outdated price, a stock count that doesn't match, a lost order.
+
+**Typical result:** systems that sync automatically, like we did for [Distri-Sal](/en/casos-de-exito/distrisal), where products, stock, prices and orders between WooCommerce and their Centum ERP stay aligned with no manual data entry.
+
+### 4. The tool is holding back growth
+
+You added a branch, a sales channel or a new country, and the tool can't handle it — or only can on a much more expensive plan. When every growth step means fighting the system, the system has become the ceiling.
+
+### 5. You pay for features you don't use and lack the ones you need
+
+Generic subscriptions are designed for the average customer. It's common to end up paying for ten modules, using three, and covering what actually matters with yet another tool.
+
+### 6. Every change depends on a third party
+
+You want to add a field, a report or an approval step, and the answer is "that's not possible" or "it's on the roadmap." With your own software, the system evolves according to your priorities.
+
+### 7. The way you work is your competitive advantage
+
+If what sets you apart is how you serve customers, how you quote or how you run operations, using the same generic tool as your competitors pulls you toward the average. A custom system turns that process into a company asset.
+
+## When is an existing tool enough?
+
+An off-the-shelf tool is the best choice when the process is standard (basic invoicing, email marketing, simple scheduling), when the company is still validating its business model and its processes change every month, or when a no-code automation with [Make or n8n](/en/blog/business-automation-with-make) connects what you already use without needing a new system.
+
+That's exactly what we assess in the initial diagnosis: often the answer is a specific integration or automation, and a full build waits until the operation calls for it.
+
+## How we build custom software at ALORA: the step-by-step process
+
+Our [custom software development](/en/soluciones/desarrollo-software) process has six stages, with iterative deliveries so you see real progress from the start:
+
+1. **Discovery call.** A first conversation to learn about your project, your business and what you need to achieve.
+2. **Analysis and technology choice.** We understand the real problem and define which type of solution solves it best: a new system, a [web application](/en/soluciones/aplicaciones-web), an integration or a combination.
+3. **Architecture and design.** We define the technical structure and design the experience before building, with screens built around how your team works.
+4. **Development and QA.** We build with maintainable code and testing at every iteration. We work AI-first: we use artificial intelligence as an accelerator at every stage to build faster, with the same technical judgment.
+5. **Launch.** We support the rollout to production and validate that every flow works with real data.
+6. **Continuous improvement.** We measure how the system is used and plan new features together with your team.
+
+Every system we deliver includes an admin panel so your team can manage data, users and operations on its own.
+
+## Real examples of custom software built by ALORA
+
+These are systems running in production, built with the process described above.
+
+### Autodux: a vehicle marketplace
+
+[Autodux](/en/casos-de-exito/autodux) needed to centralize a car buying and selling market in Comodoro Rivadavia that was fragmented across groups and scattered listings. We built a complete platform with users, listings, search and vehicle detail pages, plus two management panels: one for agencies and individuals to manage their presence, and another for Autodux to control platform quality. The architecture is ready to add automated payments and expand to new cities.
+
+### ALORA CRM: a sales CRM with WhatsApp and AI
+
+[ALORA CRM](/en/casos-de-exito/alora-crm) is our own CRM, built because no generic tool reflected our sales process. It has an automated stage pipeline, lead cards that fill themselves in based on the source, integrated WhatsApp on the official API, and a dashboard with closed deals, sales cycle and performance by country and source. Today it runs as a white-label product for 4 clients, each with its own process and its own data — a good example of custom software that becomes a product.
+
+### LIDIA: a SaaS product for healthcare
+
+[LIDIA](/en/casos-de-exito/soy-lidia) is a management system for medical practices and clinics with an AI agent that books real appointments over WhatsApp around the clock, collects deposits with Mercado Pago inside the conversation, and syncs multi-professional, multi-location schedules with Google Calendar. It's currently used in Argentina, Uruguay, Spain and Chile.
+
+## How much does custom software cost, and how long does it take?
+
+Cost and timeline depend on three variables: how many processes the system covers, how many integrations it needs, and how many types of users will work with it. A well-scoped first module — an integration, a dashboard, a management system for a single process — can be done in weeks. A complete platform with multiple roles, payments and integrations takes months, and is best built in stages.
+
+Starting with a focused first version (an MVP) and adding features based on real usage is almost always the most efficient way to invest: you validate quickly, learn from actual use, and decide each next stage with concrete information.
+
+## How to get started
+
+1. Identify the process creating the most friction today: the one that eats the most hours, causes the most errors or most limits growth.
+2. Describe how it works today, even if it's spreadsheets and messages: what comes in, who handles it, what goes out.
+3. List the tools you already use that the system would need to connect with.
+4. Define what success looks like: fewer hours, fewer errors, more capacity, better visibility.
+
+That's enough for a first conversation. At ALORA we run a free diagnosis: we analyze your process, tell you whether an existing tool, an integration or a custom build makes more sense, and show you what can be built and in which stages. [Book a free 20-minute call](/en/contacto).
+      `,
+    },
+    faq: {
+      es: [
+        { q: "¿Qué es el software a medida y en qué se diferencia del software enlatado?", a: "El software a medida se diseña y construye para el proceso específico de una empresa. El software enlatado es un producto genérico pensado para el cliente promedio. Con el enlatado, el equipo se adapta a la herramienta; con el software a medida, la herramienta se adapta al equipo." },
+        { q: "¿Cuánto cuesta desarrollar un software a medida para una empresa?", a: "Depende de cuántos procesos resuelve el sistema, cuántas integraciones necesita y cuántos tipos de usuario lo usan. Un primer módulo acotado requiere una inversión mucho menor que una plataforma completa. En ALORA cotizamos después de un diagnóstico gratuito del proceso concreto." },
+        { q: "¿Cuánto tiempo tarda desarrollar un software a medida?", a: "Un primer módulo bien acotado, como una integración o un panel de gestión para un solo proceso, se resuelve en semanas. Una plataforma completa con varios roles, pagos e integraciones lleva meses y conviene construirla por etapas." },
+        { q: "¿Cómo saber si mi empresa necesita software a medida o alcanza con una herramienta existente?", a: "Las señales más claras son: el equipo trabaja en planillas paralelas al sistema oficial, los sistemas no se sincronizan entre sí, la herramienta no soporta el crecimiento o el proceso no entra en su molde. Si el proceso es estándar, una herramienta existente o una automatización no-code suele alcanzar." },
+        { q: "¿El software a medida es solo para empresas grandes?", a: "No. El tamaño de la empresa define el alcance del proyecto, no si aplica. Una PyME puede necesitar una integración entre su ecommerce y su ERP o un sistema de gestión para un único proceso, que se desarrolla en semanas." },
+        { q: "¿Se puede integrar un software a medida con el ERP, el CRM o WhatsApp que ya uso?", a: "Sí. Las integraciones son una de las razones más comunes para desarrollar software a medida: sincronizar stock y precios entre ecommerce y ERP, conectar un CRM con WhatsApp mediante la API oficial o centralizar datos de varias herramientas en un solo panel." },
+        { q: "¿Conviene empezar un software a medida con un MVP?", a: "En la mayoría de los casos, sí. Una primera versión acotada permite validar rápido, aprender del uso real y decidir las siguientes funciones con información concreta en lugar de suposiciones." },
+        { q: "¿Qué pasa después de lanzar un software a medida?", a: "El sistema entra en una etapa de mejora continua: se mide cómo se usa, se corrigen ajustes y se planifican nuevas funciones según las prioridades del negocio. En ALORA acompañamos esa etapa junto al equipo del cliente." },
+      ],
+      en: [
+        { q: "What is custom software and how is it different from off-the-shelf software?", a: "Custom software is designed and built for a company's specific process. Off-the-shelf software is a generic product designed for the average customer. With off-the-shelf tools, the team adapts to the tool; with custom software, the tool adapts to the team." },
+        { q: "How much does it cost to develop custom software for a business?", a: "It depends on how many processes the system covers, how many integrations it needs and how many types of users work with it. A focused first module requires a much smaller investment than a full platform. At ALORA we quote after a free diagnosis of the actual process." },
+        { q: "How long does it take to develop custom software?", a: "A well-scoped first module, like an integration or a management panel for a single process, can be done in weeks. A complete platform with multiple roles, payments and integrations takes months and is best built in stages." },
+        { q: "How do I know if my business needs custom software or if an existing tool is enough?", a: "The clearest signs are: the team works in spreadsheets parallel to the official system, systems don't sync with each other, the tool can't support growth, or the process doesn't fit its mold. If the process is standard, an existing tool or a no-code automation is usually enough." },
+        { q: "Is custom software only for large companies?", a: "No. Company size defines the project's scope, not whether it applies. A small business may need an integration between its ecommerce and its ERP, or a management system for a single process, which can be built in weeks." },
+        { q: "Can custom software integrate with the ERP, CRM or WhatsApp I already use?", a: "Yes. Integrations are one of the most common reasons to build custom software: syncing stock and prices between ecommerce and an ERP, connecting a CRM to WhatsApp through the official API, or bringing data from several tools into a single dashboard." },
+        { q: "Should custom software start as an MVP?", a: "In most cases, yes. A focused first version lets you validate quickly, learn from real usage, and decide the next features based on concrete information instead of assumptions." },
+        { q: "What happens after custom software launches?", a: "The system moves into continuous improvement: usage is measured, adjustments are made and new features are planned according to business priorities. At ALORA we support that stage alongside the client's team." },
       ],
     },
   },

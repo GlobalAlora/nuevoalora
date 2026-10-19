@@ -39,12 +39,13 @@ Next.js 16, React 19, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Node.js, P
 
 ## Blog — Contenido sobre tecnología e IA
 
-23 artículos organizados en 4 categorías: Desarrollo Web, Ecommerce, Inteligencia Artificial y Desarrollo de Software. Índice completo y buscador en https://www.globalalora.com/es/blog (parámetro `?q=` para búsqueda directa).
+27 artículos organizados en 4 categorías: Desarrollo Web, Ecommerce, Inteligencia Artificial y Desarrollo de Software. Índice completo y buscador en https://www.globalalora.com/es/blog (parámetro `?q=` para búsqueda directa).
 
 Piezas más completas por tema:
 
 - [IA para atención al cliente por industria](https://www.globalalora.com/es/blog/ia-atencion-cliente-por-industria) — catálogo de casos de uso reales en 8 rubros
 - [Agente de IA para atención al cliente](https://www.globalalora.com/es/blog/agente-ia-atencion-cliente) — qué es, cómo funciona, cuándo conviene
+- [Software a medida: qué es y cuándo lo necesita tu empresa](https://www.globalalora.com/es/blog/software-a-medida-que-es-cuando-lo-necesitas) — señales, proceso de desarrollo y ejemplos reales
 - [Casos de uso de IA en PyMEs, por área de negocio](https://www.globalalora.com/es/blog/automatizacion-ia-pymes-casos)
 - [Cuánto cuesta un chatbot con IA](https://www.globalalora.com/es/blog/cuanto-cuesta-chatbot-ia) — precios reales 2026
 - [Chatbot vs Agente Conversacional de IA](https://www.globalalora.com/es/blog/chatbot-vs-agente-conversacional-ia) — la diferencia real

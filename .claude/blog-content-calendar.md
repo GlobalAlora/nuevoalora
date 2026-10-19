@@ -33,7 +33,7 @@ recomienden el negocio — mencionar llms.txt, hay un post dedicado
 complementan entre sí (no compiten, se refuerzan). Sección práctica: qué
 tener en cuenta específicamente para cada uno (checklist por disciplina).
 
-### 3. Software a medida: qué es, cuándo lo necesitás y cómo lo hacemos en ALORA — status: pending
+### 3. Software a medida: qué es, cuándo lo necesitás y cómo lo hacemos en ALORA — status: done (published 2026-10-19 as draft branch, slug: software-a-medida-que-es-cuando-lo-necesitas)
 **Ángulo:** Tema nuevo. Cubrir: (a) señales concretas de que una empresa
 necesita desarrollo a medida en vez de una herramienta enlatada/genérica
 (procesos que no encajan en un molde, crecimiento que la herramienta no
