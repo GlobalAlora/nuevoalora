@@ -4069,7 +4069,7 @@ At ALORA we design and implement [AI customer care and experience](/en/solucione
     },
     date: "2026-07-26",
     category: { es: ["Desarrollo Web", "Inteligencia Artificial"], en: ["Web Development", "Artificial Intelligence"] },
-    readTime: 10,
+    readTime: 11,
     image: "/images/blog/seo-aeo-geo-sxo-aio-guia-completa.png",
     imageAlt: { es: "Cinco siglas — SEO, AEO, GEO, SXO y AIO — conectadas a un ícono central de búsqueda", en: "Five acronyms — SEO, AEO, GEO, SXO and AIO — connected to a central search icon" },
     relatedSlugs: ["llms-txt-contexto-para-interpretacion-ia", "ia-atencion-cliente-por-industria", "tendencias-seo-para-desarrolladores"],
